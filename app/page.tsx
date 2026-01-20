@@ -30,7 +30,7 @@ export default function Home() {
 
               <div className="space-y-2">
                 <p className="text-slate-800 dark:text-slate-100 text-xl font-light tracking-tight">
-                  상처 없는 이별을 위한 메시지 만들기
+                  깔끔한 이별을 위한 메세지 만들기
                 </p>
                 <p className="text-slate-400 dark:text-slate-500 text-sm font-light tracking-wide">
                   당신의 상황에 꼭 맞는 마지막 인사를 대신 써 드립니다.
