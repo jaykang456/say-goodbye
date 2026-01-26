@@ -6,14 +6,22 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "깔끔한 이별을 위한 메시지 만들기 | Say_goodbye",
-  description: "당신의 상황에 꼭 맞는 마지막 인사를 대신 써 드립니다.",
+  title: "깔끔한 이별을 위한 메세지 만들기 | SAY GOODBYE",
+  description: "당신의 상황에 꼭 맞는 마지막 인사를  대신 써 드립니다.",
   manifest: "/manifest.json",
   openGraph: {
-    title: "깔끔한 이별을 위한 메시지 만들기 | Say_goodbye",
-    description: "당신의 상황에 꼭 맞는 마지막 인사를 대신 써 드립니다.",
+    title: "깔끔한 이별을 위한 메세지 만들기 | SAY GOODBYE",
+    description: "당신의 상황에 꼭 맞는 마지막 인사를  대신 써 드립니다.",
     siteName: "Say_goodbye",
     type: "website",
+    images: [
+      {
+        url: "/icon-512x512.png",
+        width: 512,
+        height: 512,
+        alt: "Say_goodbye Logo",
+      },
+    ],
   },
 };
 
